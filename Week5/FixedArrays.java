@@ -1,3 +1,5 @@
+package Week5;
+
 // This program contains the corrected versions of the array bugs. 
 public class FixedArrays { 
  public static void main(String[] args) { 
