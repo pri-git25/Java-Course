@@ -15,9 +15,10 @@ public class TypeConversion {
  // int to long: automatic widening. 
  long longValue = intValue;
 
+
  System.out.println("long value (from int): " + longValue); 
  // float to double: automatic widening. 
- float floatValue = 3.14f; 
+  float floatValue = 3.14f; 
  double doubleFromFloat = floatValue; 
  System.out.println("double value (from float): " + doubleFromFloat); 
  // ============================================================  // EXPLICIT CASTING (NARROWING) - manual 
