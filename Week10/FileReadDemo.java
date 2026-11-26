@@ -9,7 +9,8 @@ public class FileReadDemo {
  // We will read the file we created in Task 2. 
  String fileName = "transactions.txt"; 
  // ============================================================  // READING THE FILE 
- // ============================================================  try { 
+ // ============================================================  
+ try { 
  // Create a File object pointing to the file. 
  File file = new File(fileName); 
   

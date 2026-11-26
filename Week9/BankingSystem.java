@@ -49,7 +49,8 @@ class BankAccount {
   
  BankAccount account = new BankAccount(5000.0); 
  System.out.println("Current Balance: KSh " + account.getBalance()); 
- // We MUST use try-catch because withdraw() declares a checked exception.  try { 
+ // We MUST use try-catch because withdraw() declares a checked exception.  
+ try { 
  System.out.println("\nAttempting to withdraw KSh 10,000...");
  // This will trigger the exception. 
  account.withdraw(10000.0); 

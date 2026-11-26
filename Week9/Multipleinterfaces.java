@@ -10,12 +10,12 @@ interface MusicPlayer {
  void playMusic(); 
 } 
 // Third Interface
-Page 6 of 18 
 interface Phone { 
  void makeCall(String number); 
 } 
 // ============================================================ // A class implementing THREE interfaces 
-// ============================================================ class Smartphone implements Camera, MusicPlayer, Phone { 
+// ============================================================ 
+ class Smartphone implements Camera, MusicPlayer, Phone { 
  private String model; 
  public Smartphone(String model) { 
  this.model = model; 
@@ -28,7 +28,6 @@ interface Phone {
  @Override 
  public void playMusic() { 
  System.out.println(model + " is playing music... ");  }
-Page 7 of 18 
  // Implementation of Phone interface 
  @Override 
  public void makeCall(String number) { 
@@ -43,12 +42,12 @@ public class MultipleInterfaces {
  myPhone.playMusic(); 
  myPhone.makeCall("0712345678"); 
  System.out.println("\n=== POLYMORPHISM WITH INTERFACES ==="); 
- // Polymorphism: We can treat the Smartphone as any of its interface types.  Camera cam = myPhone; // A Smartphone IS-A Camera 
+ // Polymorphism: We can treat the Smartphone as any of its interface types.  
+ Camera cam = myPhone; // A Smartphone IS-A Camera 
  MusicPlayer mp = myPhone; // A Smartphone IS-A MusicPlayer 
  // cam can only access camera methods. 
  cam.takePhoto();
-Page 8 of 18 
- // cam.playMusic(); // ERROR! The Camera interface doesn't know about playMusic().   
+ //cam.playMusic(); // ERROR! The Camera interface doesn't know about playMusic().   
  // mp can only access music methods. 
  mp.playMusic(); 
  } 

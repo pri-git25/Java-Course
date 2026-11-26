@@ -2,8 +2,8 @@ package Week9;
 
 // This program demonstrates the difference between an Abstract Class and an Interface. 
 // ============================================================ // ABSTRACT CLASS
-Page 2 of 18 
-// ============================================================ // Represents an "IS-A" relationship with shared code (state/behavior). abstract class Animal { 
+// ============================================================ // Represents an "IS-A" relationship with shared code (state/behavior). 
+ abstract class Animal { 
  // Abstract classes can have fields (state). 
  protected String name; 
  public Animal(String name) { 
@@ -17,16 +17,18 @@ Page 2 of 18
  public abstract void makeSound(); 
 } 
 // ============================================================ // INTERFACE 
-// ============================================================ // Represents a "CAN-DO" capability. It defines a contract with NO state (fields). // By default, all methods in an interface are public and abstract. interface Flyable { 
+// ============================================================ // Represents a "CAN-DO" capability. It defines a contract with NO state (fields). // By default, all methods in an interface are public and abstract. 
+ interface Flyable { 
  // Interfaces cannot have instance fields like 'name'.
-Page 3 of 18 
  // They can only have constants (public static final). 
  int MAX_ALTITUDE = 10000;  
- // Abstract method: Must be implemented by any class that implements this interface.  void fly(); 
+ // Abstract method: Must be implemented by any class that implements this interface.  
+ void fly(); 
 } 
 // ============================================================ // SUBCLASS IMPLEMENTING BOTH 
 // ============================================================ // A Bird IS-AN Animal, and it CAN-DO Fly. 
-// Note: We use 'extends' for the class and 'implements' for the interface. class Bird extends Animal implements Flyable { 
+// Note: We use 'extends' for the class and 'implements' for the interface. 
+ class Bird extends Animal implements Flyable { 
   
  public Bird(String name) { 
  super(name); // Call the abstract class constructor. 
@@ -38,12 +40,12 @@ Page 3 of 18
  } 
  // Implementing the method from the Flyable interface. 
  @Override
-Page 4 of 18 
  public void fly() { 
  System.out.println(name + " is flying up to " + MAX_ALTITUDE + " feet.");  } 
 } 
 // ============================================================ // MAIN CLASS 
-// ============================================================ public class InterfaceVsAbstract { 
+// ============================================================ 
+ public class InterfaceVsAbstract { 
  public static void main(String[] args) { 
  // Create a Bird object. 
  Bird myBird = new Bird("Tweety"); 

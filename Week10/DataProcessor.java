@@ -22,7 +22,8 @@ public class DataProcessor {
  double totalMarks = 0; 
  int studentCount = 0; 
  // ============================================================  // STEP 1: READ AND PROCESS THE CSV 
- // ============================================================  try {
+ // ============================================================  
+ try {
  File file = new File(inputFile); 
  Scanner scanner = new Scanner(file); 
   

@@ -1,3 +1,5 @@
+package Week5;
+
 // This program demonstrates the basics of ArrayLists in Java. // ArrayList is a dynamic array that can grow and shrink. 
 // Import the ArrayList class from java.util package. 
 import java.util.ArrayList; 

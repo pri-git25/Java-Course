@@ -16,7 +16,8 @@ public class ArrayBasics {
  numbers[2] = 30; // Third element (index 2) 
  numbers[3] = 40; // Fourth element (index 3) 
  numbers[4] = 50; // Fifth element (index 4) 
- // Method 2: Declare and initialize in one line using curly braces.  // The array size is determined automatically by the number of values.  int[] scores = {85, 92, 78, 95, 88, 76, 90}; 
+ // Method 2: Declare and initialize in one line using curly braces.  // The array size is determined automatically by the number of values.  
+ int[] scores = {85, 92, 78, 95, 88, 76, 90}; 
  // Method 3: Declare a String array. 
  String [ ] names = {"Alice", "Bob", "Charlie", "Diana"}; 
  // ============================================================  // SECTION 2: ACCESSING ARRAY ELEMENTS 
@@ -62,6 +63,6 @@ public class ArrayBasics {
  // Create a String array. 
  String[ ] defaultStrings = new String[3]; 
  // Default value for String array is null. 
- System.out.println("Default String: " + defaultStrings[0]); // null  } 
+ System.out.println("Default String: " + defaultStrings[0]); // null  
+ } 
 } 
-}

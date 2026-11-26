@@ -16,7 +16,8 @@ public class Book {
  this.title = title; 
  this.author = author; 
  setPrice(price); // Use setter to validate 
- this.isAvailable = true; // New books are available by default  } 
+ this.isAvailable = true; // New books are available by default 
+  } 
  // ============================================================  // 3. GETTERS (Accessors) 
  // ============================================================  // Used to READ private fields safely. 
  public String getTitle() { 
@@ -68,5 +69,4 @@ public class Book {
  System.out.println("-------------------------"); 
  }
 }
-} 
 
